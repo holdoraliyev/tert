@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #abd20d9d;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  width: 320px;
+}
+
+.vv {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.vv h1 {
+  font-size: 1.5rem;
+}
+
+.theme-toggle {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-size: 0.6rem;
+}
+
+.css   {
+  display: flex;
+  align-items: center;
+  background: #242d44;
+  border-radius: 20px;
+  padding: 4px 6px;
+  margin-top: 4px;
+  gap: 6px;
+  position: relative;
+}
+
+.theme-options label {
+  font-size: 0.6rem;
+  color: white;
+}
+
+.llo {
+  position: absolute;
+  right: 4px;
+  top: 4px;
+  width: 14px;
+  height: 14px;
+  background: #d03f2f;
+  border-radius: 50%;
+}
+
+.display {
+  background: #1e42a5;
+  border-radius: 8px;
+  font-size: 2rem;
+  padding: 20px;
+  text-align: right;
+  margin-bottom: 20px;
+}
+
+.buttons {
+  background: #242d44;
+  padding: 20px;
+  border-radius: 10px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+button {
+  background: #eae3dc;
+  color: #444;
+  font-size: 1.2rem;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 3px #b4a597;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #ffffff;
+}
+
+button.del, .reset {
+  background: #0038e2;
+  color: white;
+  box-shadow: 0 3px #414e73;
+}
+
+button.equals {
+  background: #d03f2f;
+  color: white;
+  grid-column: span 2;
+  box-shadow: 0 3px #93261a;
+}
+
+.reset {
+  grid-column: span 2;
+}
